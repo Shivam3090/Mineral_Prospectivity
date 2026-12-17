@@ -1,0 +1,4 @@
+model,undiscovered_in_top_5pct,undiscovered_in_top_2pct,drill_targets,discoveries,cost_per_discovery,till_weight
+Geology and geophysics only,0.64,0.32,20,4,750000,
+"Plus till gold, as sampled",0.6,0.32,20,2,1500000,0.19
+"Plus till gold, moved back up-ice",0.96,0.6,20,7,428571,2.8
